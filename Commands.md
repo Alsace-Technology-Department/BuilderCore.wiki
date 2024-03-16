@@ -3,8 +3,11 @@
 ## 插件命令
 
 - `/buildercore`
-    - **权限**: `buildercoreadmin`
+    - **权限**: `buildercore.admin`
     - **用法**: `/buildercore` - 显示插件主命令信息。
+- `/whois`
+  - **权限**: `buildercore.commands.whois`
+  - **用法**: `/whois <player>` - 查看玩家信息。
 
 ## 飞行和移动
 
